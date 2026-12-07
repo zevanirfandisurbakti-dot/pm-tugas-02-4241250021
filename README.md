@@ -16,7 +16,30 @@
 Pastikan Dart SDK sudah terpasang, lalu jalankan dari folder proyek:
 
 ```powershell
-dart run bin/pm_tugas_02_4241250021.dart
+KATALOG TOKO OLEH-OLEH MEDAN
+Kode  Nama                           Harga
+------------------------------------------
+P01   Kopi Sidikalang 250 g       Rp45.000
+P02   Kopi Gayo 250 g             Rp55.000
+P03   Teh Kayu Aro 100 g          Rp25.000
+P04   Gula Aren 500 g             Rp30.000
+P05   Bolu Meranti                Rp80.000
+------------------------------------------
+Pesanan (contoh: P01x2, P03x1): p01x2, p04x1
+
+==================================================
+STRUK BELANJA
+==================================================
+Nama                         Harga  Qty   Subtotal
+--------------------------------------------------
+Kopi Sidikalang 250 g     Rp45.000    2   Rp90.000
+Gula Aren 500 g           Rp30.000    1   Rp30.000
+--------------------------------------------------
+Total                                    Rp120.000
+Diskon 10%                               -Rp12.000
+Jumlah bayar                             Rp108.000
+==================================================
+Kategori dibeli : Kopi, Pemanis
 ```
 
 Program ini berjalan di terminal dan tidak membutuhkan Android Studio.
