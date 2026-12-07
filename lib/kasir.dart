@@ -56,7 +56,7 @@ HasilParsing parsingPesanan(
 
     final produk = daftarProduk[kode];
     if (produk == null) {
-      ditolak.add('$item (kode produk tidak ada)');
+      ditolak.add('$item (kode tidak ditemukan)');
       continue;
     }
 

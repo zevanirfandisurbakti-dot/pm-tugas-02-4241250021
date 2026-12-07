@@ -57,17 +57,34 @@ Jumlah bayar                  Rp103.500
 Kategori dibeli : Kopi, Teh
 ```
 
-### Ada kode dan jumlah tidak valid
+### Pesanan dengan kode dan jumlah tidak valid
 
-Input: `P01x2, P99x1, P03xabc`
+Input: `P01x1, P99x2, P03xabc`
 
 ```text
-Total                          Rp90.000
-Diskon 10%                          Rp0
-Jumlah bayar                   Rp90.000
-Item ditolak    :
-  - P99x1 (kode produk tidak ada)
-  - P03xabc (jumlah tidak valid)
+KATALOG TOKO
+==================================================
+Kode    Nama                                Harga
+--------------------------------------------------
+P01     Kopi Sidikalang 250 g               45000
+P02     Kopi Gayo 250 g                     55000
+P03     Teh Kayu Aro 100 g                  25000
+P04     Gula Aren 500 g                     30000
+P05     Bolu Meranti                        80000
+==================================================
+Pesanan (contoh: P01x2, P03x1): P01x1, P99x2, P03xabc
+
+==================================================
+STRUK BELANJA
+==================================================
+Kopi Sidikalang 250 g x1                      Rp45.000
+--------------------------------------------------
+Total                                          Rp45.000
+Diskon 10%                                         Rp0
+Jumlah bayar                                   Rp45.000
+==================================================
+Kategori dibeli: Kopi
+Item ditolak : P99x2 (kode tidak ditemukan); P03xabc (jumlah tidak valid)
 ```
 
 ## Penjelasan `var`, `final`, `const`, dan null safety

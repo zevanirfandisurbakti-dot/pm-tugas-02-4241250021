@@ -20,7 +20,7 @@ void main() {
         expect(hasil.pesanan, hasLength(1));
         expect(hasil.pesanan.single.kode, 'P01');
         expect(hasil.ditolak, hasLength(4));
-        expect(hasil.ditolak[0], contains('kode produk tidak ada'));
+        expect(hasil.ditolak[0], contains('kode tidak ditemukan'));
         expect(hasil.ditolak[1], contains('jumlah tidak valid'));
         expect(hasil.ditolak[2], contains('jumlah tidak valid'));
         expect(hasil.ditolak[3], contains('format harus'));
